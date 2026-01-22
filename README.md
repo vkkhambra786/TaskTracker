@@ -39,30 +39,11 @@ A comprehensive full-stack application for managing employees and tasks with rol
 
 ### 1. Clone the Repository
 ```bash
-git clone <repository-url>
+git clone  https://github.com/vkkhambra786/TaskTracker.git
 cd full-stack
 ```
-
-### 2. Database Setup
-
-#### Create Database
-```bash
-# Login to MySQL
-mysql -u root -p
-
-# Create database and import schema
-mysql -u root -p < backend/database/schema.sql
-```
-
-Or manually:
-```sql
-CREATE DATABASE employee_task_tracker;
-USE employee_task_tracker;
-```
-
-Then run the SQL commands from `backend/database/schema.sql`
-
-### 3. Backend Setup
+ 
+### 2. Backend Setup
 
 ```bash
 # Navigate to backend directory
@@ -72,7 +53,7 @@ cd backend
 npm install
 
 # Create .env file
-cp .env.example .env
+
 
 # Edit .env file with your database credentials
 # Required variables:
@@ -93,8 +74,6 @@ cd frontend
 # Install dependencies
 npm install
 
-# Create .env file
-cp .env.example .env
 
 # Edit .env file if needed (default: http://localhost:5000/api)
 ```
